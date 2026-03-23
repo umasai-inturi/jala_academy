@@ -1,0 +1,8 @@
+div {
+    border-style: groove ridge inset outset;
+   
+    border-width: 6px;
+  
+    border-color: orangered;
+    
+}

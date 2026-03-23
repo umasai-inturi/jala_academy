@@ -1,0 +1,78 @@
++-------------+----------+----------+
+| salesperson | customer | CITY     |
++-------------+----------+----------+
+| Motika      | Hoffman  | London   |
+| Peel        | Hoffman  | London   |
+| Serres      | Liu      | San Jose |
+| Motika      | Clemens  | London   |
+| Peel        | Clemens  | London   |
+| Serres      | Cisneros | San Jose |
++-------------+----------+----------+
+6 rows in set (0.00 sec)
+
++----------+-------------+
+| customer | salesperson |
++----------+-------------+
+| Hoffman  | Peel        |
+| Liu      | Serres      |
+| Grass    | Serres      |
+| Giovanne | Axelrod     |
+| Pereira  | Motika      |
+| Clemens  | Rafkin      |
+| Cisneros | Rafkin      |
++----------+-------------+
+7 rows in set (0.00 sec)
+
++------+----------+
+| ONUM | customer |
++------+----------+
+| 3003 | Hoffman  |
+| 3009 | Giovanne |
+| 3005 | Liu      |
+| 3007 | Grass    |
+| 3010 | Grass    |
+| 3008 | Clemens  |
+| 3011 | Clemens  |
+| 3002 | Pereira  |
+| 3001 | Cisneros |
+| 3006 | Cisneros |
++------+----------+
+10 rows in set (0.00 sec)
+
++------+-------------+----------+
+| ONUM | salesperson | customer |
++------+-------------+----------+
+| 3003 | Peel        | Hoffman  |
+| 3008 | Peel        | Clemens  |
+| 3011 | Peel        | Clemens  |
+| 3005 | Serres      | Liu      |
+| 3007 | Serres      | Grass    |
+| 3010 | Serres      | Grass    |
+| 3009 | Axelrod     | Giovanne |
+| 3002 | Motika      | Pereira  |
+| 3001 | Rafkin      | Cisneros |
+| 3006 | Rafkin      | Cisneros |
++------+-------------+----------+
+10 rows in set (0.00 sec)
+
++------+----------+----------+--------+------+
+| CNUM | CNAME    | CITY     | RATING | SNUM |
++------+----------+----------+--------+------+
+| 2003 | Liu      | San Jose |    300 | 1002 |
+| 2004 | Grass    | Berlin   |    100 | 1002 |
+| 2006 | Clemens  | London   |    300 | 1007 |
+| 2008 | Cisneros | San Jose |    200 | 1007 |
++------+----------+----------+--------+------+
+4 rows in set (0.00 sec)
+
++------+------+---------+------+-------------------+
+| ONUM | SNUM | AMT     | COMM | commission_amount |
++------+------+---------+------+-------------------+
+| 3009 | 1003 | 1713.23 | 0.10 |          171.3230 |
+| 3005 | 1002 | 5160.45 | 0.13 |          670.8585 |
+| 3008 | 1001 | 4723.00 | 0.12 |          566.7600 |
+| 3011 | 1001 | 9891.88 | 0.12 |         1187.0256 |
+| 3001 | 1007 |   18.69 | 0.15 |            2.8035 |
+| 3006 | 1007 | 1098.16 | 0.15 |          164.7240 |
++------+------+---------+------+-------------------+
+6 rows in set (0.00 sec)

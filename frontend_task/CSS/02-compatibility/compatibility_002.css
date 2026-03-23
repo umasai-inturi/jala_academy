@@ -1,0 +1,15 @@
+ul.menu-one {
+    list-style-type: disc;
+}
+
+ul.menu-two {
+    list-style-type: square;
+}
+
+ol.menu-three {
+    list-style-type: upper-alpha;
+}
+
+ol.menu-four {
+    list-style-type: lower-roman;
+}

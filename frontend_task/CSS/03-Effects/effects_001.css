@@ -1,0 +1,23 @@
+.picture {
+    width: 1200px;
+    height: 700px;
+    opacity: 1;
+    filter: alpha(opacity=100);
+    background: url(https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1280&q=80) no-repeat;
+}
+
+.picture:hover {
+    opacity: 0.7;
+    filter: alpha(opacity=50);
+}
+
+.picture:hover {
+    -moz-box-shadow: 0 0 120px rgb(255, 140, 0);
+    -webkit-box-shadow: 0 0 120px rgb(255, 140, 0);
+    box-shadow: 0 0 120px rgb(255, 140, 0);
+}
+
+p {
+    color: maroon;
+    text-transform: uppercase;
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Input Constraints Demo</title>
+</head>
+
+<body>
+    <h1>
+        Demonstrating input constraints: disabled, max, maxlength, min, readonly,
+        required, size, value
+    </h1>
+
+    <form>
+        <label for="country">Country:</label><br />
+        <input type="text" id="country" name="country" value="Canada" disabled /><br />
+        <label for="province">Province:</label><br />
+        <input type="text" id="province" name="province" value="ON" />
+    </form>
+    <br />
+
+    <form>
+        <label for="oldDate">Enter a date before 2000-01-01:</label>
+        <input type="date" id="oldDate" name="oldDate" max="1999-12-31" /><br /><br />
+
+        <label for="newDate">Enter a date after 2030-01-01:</label>
+        <input type="date" id="newDate" name="newDate" min="2030-01-02" /><br /><br />
+
+        <label for="quantity">Quantity (1 to 20):</label>
+        <input type="number" id="quantity" name="quantity" min="1" max="20" />
+    </form>
+    <br />
+
+    <form>
+        <label for="address">Address:</label><br />
+        <input type="text" id="address" name="address" size="45" /><br />
+        <label for="postal">Postal Code:</label><br />
+        <input type="text" id="postal" name="postal" maxlength="6" size="6" />
+    </form>
+    <br />
+
+    <form>
+        <label for="account">Account ID:</label><br />
+        <input type="text" id="account" name="account" value="ACC1234" readonly /><br />
+        <label for="displayName">Display Name:</label><br />
+        <input type="text" id="displayName" name="displayName" value="Explorer" />
+    </form>
+    <br />
+
+    <form>
+        <label for="contact">Contact Email:</label>
+        <input type="text" id="contact" name="contact" required />
+    </form>
+    <br />
+
+    <form>
+        <label for="org">Organization:</label><br />
+        <input type="text" id="org" name="org" size="45" /><br />
+        <label for="team">Team Code:</label><br />
+        <input type="text" id="team" name="team" size="5" />
+    </form>
+    <br />
+
+    <form>
+        <label for="brand">Vehicle Brand:</label><br />
+        <input type="text" id="brand" name="brand" value="Honda" /><br />
+        <label for="model">Vehicle Model:</label><br />
+        <input type="text" id="model" name="model" value="Civic" />
+    </form>
+</body>
+
+</html>

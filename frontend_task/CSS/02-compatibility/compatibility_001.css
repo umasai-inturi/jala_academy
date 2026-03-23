@@ -1,0 +1,19 @@
+table {
+    border-collapse: collapse;
+    border: 2px solid black;
+}
+
+th,
+td {
+    border: 2px solid black;
+}
+
+table.a1 {
+    table-layout: fixed;
+    width: 220px;
+}
+
+table.a2 {
+    table-layout: auto;
+    width: 100%;
+}

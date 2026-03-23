@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h2>Adding Properties using Prototype</h2>
+
+    <p id="display"></p>
+
+    <script>
+        function Employee(first, last, age, role) {
+            this.firstName = first;
+            this.lastName = last;
+            this.age = age;
+            this.role = role;
+        }
+
+        Employee.prototype.company = "Tech Solutions";
+
+        const emp = new Employee("Riya", "Mehta", 27, "Developer");
+
+        document.getElementById("display").innerHTML =
+            "Company: " + emp.company;
+    </script>
+</body>
+
+</html>

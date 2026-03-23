@@ -1,0 +1,53 @@
+table {
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+tr {
+    position: relative;
+    z-index: 1;
+}
+
+td {
+    border: solid 1px #333;
+    border-style: solid none;
+    padding: 12px;
+}
+
+td:first-child {
+    border-left-style: solid;
+    border-top-left-radius: 6px;
+    border-bottom-left-radius: 6px;
+}
+
+td:last-child {
+    border-right-style: solid;
+    border-bottom-right-radius: 6px;
+    border-top-right-radius: 6px;
+}
+
+tr:last-child td {
+    border-bottom: solid 1px #333;
+}
+
+tr:hover {
+    z-index: 4;
+}
+
+tr:hover td {
+    border-color: #1e88e5;
+    border-style: solid none;
+    padding: 12px;
+}
+
+tr:hover td:first-child {
+    border-left-style: solid;
+    border-top-left-radius: 6px;
+    border-bottom-left-radius: 6px;
+}
+
+tr:hover td:last-child {
+    border-right-style: solid;
+    border-bottom-right-radius: 6px;
+    border-top-right-radius: 6px;
+}

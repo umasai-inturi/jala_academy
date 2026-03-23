@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h2>Example of call() and apply()</h2>
+
+    <p id="output"></p>
+
+    <script>
+        const infoUtil = {
+            getDetails: function (city, pin) {
+                return this.first + " " + this.last + " - " + city + " (" + pin + ")";
+            },
+        };
+
+        const person = {
+            first: "Neha",
+            last: "Gupta",
+        };
+
+        document.getElementById("output").innerHTML =
+            infoUtil.getDetails.apply(person, ["Mumbai", "400001"]);
+
+        document.getElementById("output").innerHTML =
+            infoUtil.getDetails.call(person, "Mumbai", "400001");
+    </script>
+</body>
+
+</html>

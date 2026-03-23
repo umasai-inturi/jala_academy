@@ -1,0 +1,24 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font: 15px/1.5 Arial, sans-serif;
+}
+
+#page-container {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+}
+
+h1,
+h2 {
+    line-height: 1.4;
+}
+
+p,
+ul,
+h1 {
+    margin: 0 0 1rem 0;
+}

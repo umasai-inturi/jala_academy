@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h2>Accessing JSON Properties using Dot Notation</h2>
+    <p id="display-area"></p>
+
+    <script>
+        const jsonText = '{"item":"Laptop", "maker":"Lenovo", "inStock":true}';
+        const obj = JSON.parse(jsonText);
+        document.getElementById("display-area").innerHTML = obj.maker;
+    </script>
+</body>
+
+</html>

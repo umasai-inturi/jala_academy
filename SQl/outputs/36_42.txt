@@ -1,0 +1,135 @@
++-----------+-----------+--------+
+| customer1 | customer2 | RATING |
++-----------+-----------+--------+
+| Pereira   | Hoffman   |    100 |
+| Grass     | Hoffman   |    100 |
+| Cisneros  | Giovanne  |    200 |
+| Clemens   | Liu       |    300 |
+| Pereira   | Grass     |    100 |
+| Hoffman   | Grass     |    100 |
+| Liu       | Clemens   |    300 |
+| Grass     | Pereira   |    100 |
+| Hoffman   | Pereira   |    100 |
+| Giovanne  | Cisneros  |    200 |
++-----------+-----------+--------+
+10 rows in set (0.00 sec)
+
++-----------+-----------+--------+
+| customer1 | customer2 | RATING |
++-----------+-----------+--------+
+| Hoffman   | Grass     |    100 |
+| Hoffman   | Pereira   |    100 |
+| Giovanne  | Cisneros  |    200 |
+| Liu       | Clemens   |    300 |
+| Grass     | Pereira   |    100 |
++-----------+-----------+--------+
+5 rows in set (0.01 sec)
+
++----------+--------------+--------------+--------------+
+| customer | salesperson1 | salesperson2 | salesperson3 |
++----------+--------------+--------------+--------------+
+| Hoffman  | Axelrod      | Motika       | Rafkin       |
+| Hoffman  | Serres       | Motika       | Rafkin       |
+| Hoffman  | Serres       | Axelrod      | Rafkin       |
+| Hoffman  | Serres       | Axelrod      | Motika       |
+| Hoffman  | Peel         | Motika       | Rafkin       |
+| Hoffman  | Peel         | Axelrod      | Rafkin       |
+| Hoffman  | Peel         | Axelrod      | Motika       |
+| Hoffman  | Peel         | Serres       | Rafkin       |
+| Hoffman  | Peel         | Serres       | Motika       |
+| Hoffman  | Peel         | Serres       | Axelrod      |
+| Giovanne | Axelrod      | Motika       | Rafkin       |
+| Giovanne | Serres       | Motika       | Rafkin       |
+| Giovanne | Serres       | Axelrod      | Rafkin       |
+| Giovanne | Serres       | Axelrod      | Motika       |
+| Giovanne | Peel         | Motika       | Rafkin       |
+| Giovanne | Peel         | Axelrod      | Rafkin       |
+| Giovanne | Peel         | Axelrod      | Motika       |
+| Giovanne | Peel         | Serres       | Rafkin       |
+| Giovanne | Peel         | Serres       | Motika       |
+| Giovanne | Peel         | Serres       | Axelrod      |
+| Liu      | Axelrod      | Motika       | Rafkin       |
+| Liu      | Serres       | Motika       | Rafkin       |
+| Liu      | Serres       | Axelrod      | Rafkin       |
+| Liu      | Serres       | Axelrod      | Motika       |
+| Liu      | Peel         | Motika       | Rafkin       |
+| Liu      | Peel         | Axelrod      | Rafkin       |
+| Liu      | Peel         | Axelrod      | Motika       |
+| Liu      | Peel         | Serres       | Rafkin       |
+| Liu      | Peel         | Serres       | Motika       |
+| Liu      | Peel         | Serres       | Axelrod      |
+| Grass    | Axelrod      | Motika       | Rafkin       |
+| Grass    | Serres       | Motika       | Rafkin       |
+| Grass    | Serres       | Axelrod      | Rafkin       |
+| Grass    | Serres       | Axelrod      | Motika       |
+| Grass    | Peel         | Motika       | Rafkin       |
+| Grass    | Peel         | Axelrod      | Rafkin       |
+| Grass    | Peel         | Axelrod      | Motika       |
+| Grass    | Peel         | Serres       | Rafkin       |
+| Grass    | Peel         | Serres       | Motika       |
+| Grass    | Peel         | Serres       | Axelrod      |
+| Clemens  | Axelrod      | Motika       | Rafkin       |
+| Clemens  | Serres       | Motika       | Rafkin       |
+| Clemens  | Serres       | Axelrod      | Rafkin       |
+| Clemens  | Serres       | Axelrod      | Motika       |
+| Clemens  | Peel         | Motika       | Rafkin       |
+| Clemens  | Peel         | Axelrod      | Rafkin       |
+| Clemens  | Peel         | Axelrod      | Motika       |
+| Clemens  | Peel         | Serres       | Rafkin       |
+| Clemens  | Peel         | Serres       | Motika       |
+| Clemens  | Peel         | Serres       | Axelrod      |
+| Pereira  | Axelrod      | Motika       | Rafkin       |
+| Pereira  | Serres       | Motika       | Rafkin       |
+| Pereira  | Serres       | Axelrod      | Rafkin       |
+| Pereira  | Serres       | Axelrod      | Motika       |
+| Pereira  | Peel         | Motika       | Rafkin       |
+| Pereira  | Peel         | Axelrod      | Rafkin       |
+| Pereira  | Peel         | Axelrod      | Motika       |
+| Pereira  | Peel         | Serres       | Rafkin       |
+| Pereira  | Peel         | Serres       | Motika       |
+| Pereira  | Peel         | Serres       | Axelrod      |
+| Cisneros | Axelrod      | Motika       | Rafkin       |
+| Cisneros | Serres       | Motika       | Rafkin       |
+| Cisneros | Serres       | Axelrod      | Rafkin       |
+| Cisneros | Serres       | Axelrod      | Motika       |
+| Cisneros | Peel         | Motika       | Rafkin       |
+| Cisneros | Peel         | Axelrod      | Rafkin       |
+| Cisneros | Peel         | Axelrod      | Motika       |
+| Cisneros | Peel         | Serres       | Rafkin       |
+| Cisneros | Peel         | Serres       | Motika       |
+| Cisneros | Peel         | Serres       | Axelrod      |
++----------+--------------+--------------+--------------+
+70 rows in set (0.00 sec)
+
++------+----------+----------+--------+------+
+| CNUM | CNAME    | CITY     | RATING | SNUM |
++------+----------+----------+--------+------+
+| 2003 | Liu      | San Jose |    300 | 1002 |
+| 2004 | Grass    | Berlin   |    100 | 1002 |
+| 2008 | Cisneros | San Jose |    200 | 1007 |
++------+----------+----------+--------+------+
+3 rows in set (0.01 sec)
+
++-----------+-----------+------+
+| customer1 | customer2 | SNUM |
++-----------+-----------+------+
+| Liu       | Grass     | 1002 |
+| Clemens   | Cisneros  | 1007 |
++-----------+-----------+------+
+2 rows in set (0.00 sec)
+
++--------------+--------------+--------+
+| salesperson1 | salesperson2 | CITY   |
++--------------+--------------+--------+
+| Peel         | Motika       | London |
++--------------+--------------+--------+
+1 row in set (0.00 sec)
+
++----------+--------+--------+
+| customer | order1 | order2 |
++----------+--------+--------+
+| Grass    |   3007 |   3010 |
+| Clemens  |   3008 |   3011 |
+| Cisneros |   3001 |   3006 |
++----------+--------+--------+
+3 rows in set (0.00 sec)

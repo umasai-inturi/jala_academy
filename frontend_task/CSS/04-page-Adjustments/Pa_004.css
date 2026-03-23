@@ -1,0 +1,42 @@
+#item-0 {
+    padding: 20px;
+}
+
+#item-1 {
+    padding-bottom: 35px;
+}
+
+#item-2 {
+    margin: 20px 45px 70px;
+}
+
+#item-3 {
+    margin: 12px 18px 28px 38px;
+}
+
+.wrapper-box {
+    background-color: #9b59b6;
+    display: inline-block;
+    margin: 12px;
+}
+
+div {
+    background-color: #f39c12;
+    color: #2c3e50;
+    font-family: "Calibri", sans-serif;
+    font-weight: bold;
+    margin: 12px;
+    display: inline-block;
+    text-align: center;
+}
+
+.inner-box {
+    background-color: #f39c12;
+    border-radius: 6px;
+    color: #2c3e50;
+    font-family: "Calibri", sans-serif;
+    font-weight: bold;
+    padding: 12px;
+    display: inline-block;
+    text-align: center;
+}

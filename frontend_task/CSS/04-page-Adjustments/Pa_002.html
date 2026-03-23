@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        h2.visible-text {
+            visibility: visible;
+        }
+
+        h2.invisible-text {
+            visibility: hidden;
+        }
+
+        tr.hide-row {
+            visibility: collapse;
+        }
+
+        table,
+        td {
+            border: 1px solid #000;
+        }
+
+        .no-display {
+            display: none;
+        }
+
+        .inline-display {
+            display: inline;
+            background-color: #e0e0e0;
+        }
+
+        .block-display {
+            display: block;
+            background-color: #bbdefb;
+        }
+
+        .contents-display {
+            display: contents;
+        }
+
+        .list-display {
+            display: list-item;
+            margin-left: 25px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Visibility and Display Demo</h1>
+
+    <h2 class="visible-text">This heading is visible</h2>
+
+    <h2 class="invisible-text">This heading is hidden</h2>
+
+    <p>The hidden heading still occupies space in the layout.</p>
+
+    <table>
+        <tr>
+            <td>Item</td>
+            <td>A</td>
+        </tr>
+        <tr class="hide-row">
+            <td>Item</td>
+            <td>B</td>
+        </tr>
+        <tr>
+            <td>Item</td>
+            <td>C</td>
+        </tr>
+    </table>
+
+    <br>
+    <h2>Display Examples</h2>
+    <p class="no-display">This paragraph is removed from layout.</p>
+    <div class="inline-display">Inline style div</div>
+    <span class="block-display">Block style span</span>
+    <div class="contents-display">Container removed, content remains.</div>
+    <div class="list-display">Displayed as a list item</div>
+
+</body>
+
+</html>

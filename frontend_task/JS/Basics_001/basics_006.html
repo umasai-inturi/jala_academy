@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <p>
+        Demonstrating how "use strict" disallows undeclared variables inside a function.
+    </p>
+
+    <script>
+        numA = 15;
+
+        checkStrict();
+
+        function checkStrict() {
+            "use strict";
+            numB = 30;
+        }
+    </script>
+</body>
+
+</html>

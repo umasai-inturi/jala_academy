@@ -1,0 +1,15 @@
+Query OK, 0 rows affected (0.06 sec)
+
+Query OK, 0 rows affected (0.04 sec)
+
+Query OK, 0 rows affected (0.04 sec)
+
+mysql> SHOW TABLES;
++-------------------------+
+| Tables_in_assignment_db |
++-------------------------+
+| cust                    |
+| orders                  |
+| salespeople             |
++-------------------------+
+3 rows in set (0.01 sec)

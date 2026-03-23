@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h1>Using "this" and hiding content</h1>
+
+    <p id="text"></p>
+    <button onclick="hideText()" id="btn">Press Me</button>
+
+    <script>
+        function hideText() {
+            document.getElementById("text").style.display = "none";
+        }
+
+        const user = {
+            firstName: "RAHUL",
+            lastName: "VERMA",
+            userId: 2050,
+            fullName: function () {
+                return this.firstName + " " + this.lastName;
+            },
+        };
+
+        document.getElementById("text").innerHTML = user.fullName();
+    </script>
+</body>
+
+</html>

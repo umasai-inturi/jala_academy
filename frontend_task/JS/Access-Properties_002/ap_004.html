@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h2>Counter with Getters and Setters</h2>
+
+    <p id="output"></p>
+
+    <script>
+        const counter = { value: 0 };
+
+        Object.defineProperty(counter, "reset", {
+            get: function () {
+                this.value = 0;
+            }
+        });
+
+        Object.defineProperty(counter, "increment", {
+            get: function () {
+                this.value++;
+            }
+        });
+
+        Object.defineProperty(counter, "decrement", {
+            get: function () {
+                this.value--;
+            }
+        });
+
+        Object.defineProperty(counter, "add", {
+            set: function (n) {
+                this.value += n;
+            }
+        });
+
+        Object.defineProperty(counter, "subtract", {
+            set: function (n) {
+                this.value -= n;
+            }
+        });
+
+        counter.reset;
+        counter.add = 50;
+        counter.subtract = 20;
+        counter.increment;
+        counter.decrement;
+
+        document.getElementById("output").innerHTML =
+            "Result: " + counter.value;
+    </script>
+</body>
+
+</html>

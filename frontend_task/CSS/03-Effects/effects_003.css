@@ -1,0 +1,43 @@
+div.static-box {
+    position: static;
+    border: 3px solid #1e90ff;
+}
+
+div.relative-box {
+    position: relative;
+    left: 30px;
+    border: 3px solid #1e90ff;
+}
+
+div.fixed-box {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    width: 240px;
+    border: 3px solid #1e90ff;
+}
+
+div.parent-box {
+    position: relative;
+    width: 420px;
+    height: 230px;
+    border: 3px solid #1e90ff;
+}
+
+div.absolute-box {
+    position: absolute;
+    top: 50px;
+    right: 15px;
+    width: 170px;
+    height: 80px;
+    border: 3px solid #1e90ff;
+}
+
+div.sticky-box {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    padding: 10px;
+    background-color: #87cefa;
+    border: 2px solid #1e90ff;
+}

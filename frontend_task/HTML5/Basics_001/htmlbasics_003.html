@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page Navigation Demo</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            width: 100vw;
+            height: 100vh;
+        }
+
+        .menu-bar {
+            width: 100vw;
+            height: 40vh;
+            background-color: #1e272e;
+            font-size: 24px;
+            text-align: center;
+            margin: 12px 4px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .menu-link {
+            color: #ffffff;
+            background-color: #0abde3;
+            height: 35px;
+            width: 90px;
+            padding: 5px;
+            border: 2px solid #dddddd;
+            text-decoration: none;
+        }
+
+        .section-box {
+            width: 100vw;
+            height: 40vh;
+            background-color: #ff6b6b;
+            font-size: 45px;
+            color: #ffffff;
+            text-align: center;
+            margin: 12px 4px;
+        }
+
+        .alt-box {
+            background-color: #341f97;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="menu-bar">
+        <a href="#sec1" class="menu-link">Section 1</a>
+        <a href="#sec2" class="menu-link">Section 2</a>
+        <a href="#sec3" class="menu-link">Section 3</a>
+        <a href="#sec4" class="menu-link">Section 4</a>
+    </div>
+
+    <div class="section-box alt-box" id="sec1">Section 1</div>
+    <div class="section-box" id="sec2">Section 2</div>
+    <div class="section-box alt-box" id="sec3">Section 3</div>
+    <div class="section-box" id="sec4">Section 4</div>
+</body>
+
+</html>

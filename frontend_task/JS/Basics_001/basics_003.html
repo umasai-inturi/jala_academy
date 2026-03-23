@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h2>Object Iteration using for...in</h2>
+    <p>The loop below goes through each property of the object and displays the values:</p>
+
+    <p id="output"></p>
+
+    <script>
+        const car = { brand: "Toyota", model: "Corolla", year: 2022 };
+
+        let carDetails = "";
+
+        for (let key in car) {
+            carDetails += car[key] + " | ";
+        }
+
+        document.getElementById("output").innerHTML = carDetails;
+    </script>
+</body>
+
+</html>

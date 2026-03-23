@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h2>JavaScript Array: Reverse Alphabetical Order</h2>
+
+    <p>The sort() function arranges items alphabetically, and reverse() changes the order.</p>
+    <p>
+        Using both together displays the list from Z to A:
+    </p>
+
+    <p id="before-sort"></p>
+    <p id="after-sort"></p>
+
+    <script>
+        const countries = [
+            "India",
+            "Canada",
+            "Brazil",
+            "Germany",
+            "Australia",
+            "Japan",
+            "France",
+        ];
+
+        document.getElementById("before-sort").innerHTML =
+            "Original: " + countries.join(", ");
+
+        countries.sort();
+        countries.reverse();
+
+        document.getElementById("after-sort").innerHTML =
+            "Descending: " + countries.join(", ");
+    </script>
+</body>
+
+</html>

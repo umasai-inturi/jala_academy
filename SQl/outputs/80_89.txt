@@ -1,0 +1,110 @@
++---------+--------+-------------+
+| name    | CITY   | type        |
++---------+--------+-------------+
+| Peel    | London | Salesperson |
+| Motika  | London | Salesperson |
+| Hoffman | London | Customer    |
+| Clemens | London | Customer    |
++---------+--------+-------------+
+4 rows in set (0.00 sec)
+
++------+---------+------------+---------+
+| SNUM | SNAME   | ODATE      | AMT     |
++------+---------+------------+---------+
+| 1001 | Peel    | 1994-10-03 |  767.19 |
+| 1001 | Peel    | 1994-10-06 | 9891.88 |
+| 1002 | Serres  | 1994-10-03 | 5160.45 |
+| 1002 | Serres  | 1994-10-05 |   75.75 |
+| 1003 | Axelrod | 1994-10-04 | 1713.23 |
+| 1004 | Motika  | 1994-10-03 | 1900.10 |
+| 1007 | Rafkin  | 1994-10-03 |   18.69 |
+| 1007 | Rafkin  | 1994-10-04 | 1098.16 |
++------+---------+------------+---------+
+8 rows in set (0.00 sec)
+
++------+---------+-----------+---------------------+
+| SNUM | SNAME   | CITY      | status              |
++------+---------+-----------+---------------------+
+| 1001 | Peel    | London    | Has local customers |
+| 1002 | Serres  | San Jose  | Has local customers |
+| 1003 | Axelrod | New York  | No local customers  |
+| 1004 | Motika  | London    | Has local customers |
+| 1007 | Rafkin  | Barcelona | No local customers  |
++------+---------+-----------+---------------------+
+5 rows in set (0.00 sec)
+
++---------+-----------+-------------------------------+
+| SNAME   | CITY      | match_info                    |
++---------+-----------+-------------------------------+
+| Peel    | London    | Peel - Matched in city        |
+| Serres  | San Jose  | Serres - Matched in city      |
+| Axelrod | New York  | Axelrod - Not matched in city |
+| Motika  | London    | Motika - Not matched in city  |
+| Rafkin  | Barcelona | Rafkin - Not matched in city  |
++---------+-----------+-------------------------------+
+5 rows in set (0.00 sec)
+
++----------+----------+--------+-------------+
+| CNAME    | CITY     | RATING | rating_type |
++----------+----------+--------+-------------+
+| Giovanne | Rome     |    200 | High Rating |
+| Liu      | San Jose |    300 | High Rating |
+| Clemens  | London   |    300 | High Rating |
+| Cisneros | San Jose |    200 | High Rating |
+| Hoffman  | London   |    100 | Low Rating  |
+| Grass    | Berlin   |    100 | Low Rating  |
+| Pereira  | Rome     |    100 | Low Rating  |
++----------+----------+--------+-------------+
+7 rows in set (0.00 sec)
+
++----------+--------+
+| name     | number |
++----------+--------+
+| Cisneros |   2008 |
+| Clemens  |   2006 |
+| Grass    |   2004 |
+| Peel     |   1001 |
+| Rafkin   |   1007 |
+| Serres   |   1002 |
++----------+--------+
+6 rows in set (0.00 sec)
+
++--------+
+| number |
++--------+
+|   1002 |
+|   2003 |
+|   2008 |
+|   3001 |
+|   3002 |
+|   3003 |
+|   3005 |
++--------+
+7 rows in set (0.00 sec)
+
++------+-------+--------+------+
+| SNUM | SNAME | CITY   | COMM |
++------+-------+--------+------+
+| 1001 | Peel  | London | 0.12 |
++------+-------+--------+------+
+1 row in set (0.00 sec)
+
++------+--------+--------+------+
+| SNUM | SNAME  | CITY   | COMM |
++------+--------+--------+------+
+| 1004 | Motika | London | 0.11 |
++------+--------+--------+------+
+1 row in set (0.00 sec)
+
++------+---------+------+----------+
+| SNUM | SNAME   | CNUM | CNAME    |
++------+---------+------+----------+
+| 1001 | Peel    | 2001 | Hoffman  |
+| 1002 | Serres  | 2003 | Liu      |
+| 1002 | Serres  | 2004 | Grass    |
+| 1003 | Axelrod | 2002 | Giovanne |
+| 1004 | Motika  | 2007 | Pereira  |
+| 1007 | Rafkin  | 2006 | Clemens  |
+| 1007 | Rafkin  | 2008 | Cisneros |
++------+---------+------+----------+
+7 rows in set (0.00 sec)
